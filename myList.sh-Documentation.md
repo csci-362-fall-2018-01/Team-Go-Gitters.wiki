@@ -9,6 +9,7 @@ for dir in linux/*; do
        done
 ```
 this only prints out the files to console
+
 So then we decided to use the pipe command to pipe the results of the `ls` command to a `.html` file
 ```
 ls > myList.html
